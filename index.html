@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dictionary Web Application</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dictionary Web Application </h1>
+
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="wordInput" 
+                placeholder="Enter an English word"
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="result" id="result">
+            <h2 id="word"></h2>
+
+            <p id="phonetic"></p>
+
+            <button id="audioBtn" style="display:none;">Play Audio</button>
+
+            <p><strong>Part of Speech:</strong> <span id="partOfSpeech"></span></p>
+            <p><strong>Meaning:</strong> <span id="meaning"></span></p>
+
+            <p><strong>Example:</strong> <span id="example"></span></p>
+        </div>
+
+        <p class="error" id="error"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
